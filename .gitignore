@@ -1,0 +1,4 @@
+__pycache__/
+.repo-search/
+repo-search-index.sqlite
+.pytest_cache/
